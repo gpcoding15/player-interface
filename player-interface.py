@@ -34,4 +34,9 @@ class Pawn(Player):
         ]
     
     def level_up(self):
-        pass
+        self.moves.extend([
+            (1, 1),
+            (-1, 1),
+            (1, -1),
+            (-1, -1)
+        ])
